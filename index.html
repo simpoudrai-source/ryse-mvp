@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RYSE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <header class="app-header">
+            <div class="logo">RYSE</div>
+            <div class="progress-indicator">
+                <span>Niv 1</span>
+                <div class="progress-bar-mini">
+                    <div class="fill" style="width: 20%"></div>
+                </div>
+            </div>
+        </header>
+
+        <main class="card-feed">
+            <div id="card-stack" class="card-stack">
+                <!-- Cards will be injected here by JS -->
+                <div class="card-placeholder">Chargement...</div>
+            </div>
+        </main>
+
+        <nav class="action-bar">
+            <button id="btn-skip" class="action-btn secondary" aria-label="Skip">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button id="btn-action" class="action-btn primary" aria-label="Complete">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 6L9 17l-5-5" />
+                </svg>
+            </button>
+        </nav>
+
+        <div class="dashboard-overlay hidden">
+            <!-- Dashboard content -->
+        </div>
+
+        <div id="deep-dive-overlay" class="deep-dive-overlay hidden">
+            <div class="deep-dive-content">
+                <button id="close-deep-dive" class="close-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12" />
+                    </svg>
+                </button>
+                <div id="deep-dive-body">
+                    <!-- Content injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
